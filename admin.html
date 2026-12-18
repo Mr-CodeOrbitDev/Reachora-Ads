@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Panel • Reachora</title><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="admin"><main><div class="hd"><h1>Admin Panel</h1></div><div class="alert">Admin only — protect this route (/admin) with server-side authentication.</div>
+<div class="grid"><div class="card kpi"><small>Users</small><b>1,284</b></div><div class="card kpi"><small>Active campaigns</small><b>342</b></div><div class="card kpi"><small>Revenue (commission)</small><b>$12,480</b></div><div class="card kpi"><small>Open tickets</small><b>17</b></div></div>
+<div class="tabs" data-js><a class="on" data-t="u">Users</a><a data-t="c">Campaigns</a><a data-t="w">Wallets</a><a data-t="t">Tickets</a><a data-t="s">System</a></div>
+<div data-tab="u" class="card sc"><table><tr><th>User</th><th>Status</th><th>Actions</th></tr><tr><td>demo@reachora.com</td><td><span class="tag">Verified</span></td><td><button class="btn r sm">Block</button> <button class="btn o sm">Verify</button></td></tr></table></div>
+<div data-tab="c" class="card" hidden>All campaigns &amp; ads monitor (filter by user, status, rejection).</div>
+<div data-tab="w" class="card" hidden><div class="row"><input placeholder="User email"><input placeholder="Amount"><button class="btn">Add Funds</button><button class="btn r">Deduct</button></div><p>Pending payments: bKash $200 <button class="btn sm">Approve</button></p></div>
+<div data-tab="t" class="card" hidden>Manage support tickets.</div>
+<div data-tab="s" class="card" hidden><label>Commission %</label><input value="10"><label>Meta API version</label><input value="v21.0"><button class="btn">Save</button></div></main><script src="assets/app.js"></script></body></html>

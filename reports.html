@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reports • Reachora</title><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="reports"><main><div class="hd"><h1>Reports</h1></div><div class="row"><select><option>Performance</option><option>Breakdown</option><option>Conversion</option></select><select multiple style="height:80px"><option selected>Spend</option><option selected>Reach</option><option>CTR</option><option>CPC</option><option>ROAS</option></select><button class="btn o">Chart</button><button class="btn o">Table</button></div>
+<div class="card"><canvas id="c"></canvas></div>
+<div class="row"><button class="btn">⬇ PDF</button><button class="btn o">⬇ CSV</button><button class="btn o">⬇ Excel</button><button class="btn or" onclick="toast('Scheduled')">✉ Schedule email report</button></div>
+<h2>Saved Reports</h2><div class="card">Weekly Performance · Monthly ROAS · Age Breakdown</div></main><script src="assets/app.js"></script><script>chart('c',[[30,50,45,70,65,90,100]],['#19d3f5'])</script></body></html>
